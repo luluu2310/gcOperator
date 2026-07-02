@@ -53,3 +53,4 @@ record_session <- function(stasiun_id, charger_id, user_id,
 
   dplyr::bind_rows(log_df, sesi_baru)
 }
+
